@@ -1,0 +1,477 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:34.84,0:00:36.20,Default,,0,0,0,,Boy: My dad's\Nsuch a dork.
+Dialogue: 0,0:00:36.24,0:00:37.04,Default,,0,0,0,,He tells me how\Nto mow the lawn,
+Dialogue: 0,0:00:37.08,0:00:39.52,Default,,0,0,0,,but he doesn't know\Nhow to do it him--
+Dialogue: 0,0:00:40.72,0:00:43.12,Default,,0,0,0,,robot: Oh, boy.\NOh, boy.
+Dialogue: 0,0:00:43.16,0:00:45.32,Default,,0,0,0,,My favorite\Ntelevision\Ntransmission.
+Dialogue: 0,0:00:45.32,0:00:47.00,Default,,0,0,0,,Son, please\Npass the peas.
+Dialogue: 0,0:00:47.04,0:00:48.16,Default,,0,0,0,,Here you go, dad.
+Dialogue: 0,0:00:48.20,0:00:50.20,Default,,0,0,0,,So tell me, son,\Nhow are things\Nat school?
+Dialogue: 0,0:00:50.24,0:00:52.56,Default,,0,0,0,,Son: Swell, pop.
+Dialogue: 0,0:00:52.56,0:00:54.16,Default,,0,0,0,,It is time for your\Ndaily refueling.
+Dialogue: 0,0:00:54.20,0:00:55.80,Default,,0,0,0,,Oh, no, mom unit.
+Dialogue: 0,0:00:55.84,0:00:58.68,Default,,0,0,0,,Can't you see\NI am attempting to view\Nthe television?
+Dialogue: 0,0:00:58.72,0:00:59.76,Default,,0,0,0,,Sheesh.
+Dialogue: 0,0:00:59.80,0:01:02.80,Default,,0,0,0,,If you are to\Ncontinue expanding\Nyour memory banks,
+Dialogue: 0,0:01:02.84,0:01:04.20,Default,,0,0,0,,you will need\Nyour daily fuel.
+Dialogue: 0,0:01:04.24,0:01:05.32,Default,,0,0,0,,More peas, son?
+Dialogue: 0,0:01:05.36,0:01:07.24,Default,,0,0,0,,No, thanks, mom.\NI'm full.
+Dialogue: 0,0:01:07.28,0:01:11.24,Default,,0,0,0,,Why can't you function\Nmore like the mom unit\Nportrayed on television?
+Dialogue: 0,0:01:11.28,0:01:12.72,Default,,0,0,0,,Sigh.
+Dialogue: 0,0:01:12.76,0:01:13.76,Default,,0,0,0,,What do\Nyou say, son?
+Dialogue: 0,0:01:13.80,0:01:16.72,Default,,0,0,0,,How's about\Nyou and me toss\Nthe old bean around?
+Dialogue: 0,0:01:16.72,0:01:17.96,Default,,0,0,0,,Swell.
+Dialogue: 0,0:01:18.00,0:01:18.92,Default,,0,0,0,,[Beep beep]
+Dialogue: 0,0:01:18.96,0:01:20.04,Default,,0,0,0,,Zoinks.
+Dialogue: 0,0:01:20.08,0:01:21.04,Default,,0,0,0,,Time for your system check.
+Dialogue: 0,0:01:21.08,0:01:22.60,Default,,0,0,0,,Time for your\Nsystem check.
+Dialogue: 0,0:01:22.64,0:01:24.20,Default,,0,0,0,,Time for your system check.
+Dialogue: 0,0:01:24.24,0:01:25.80,Default,,0,0,0,,Dad unit, please.
+Dialogue: 0,0:01:25.84,0:01:29.24,Default,,0,0,0,,I am fully capable\Nof running my own\Nsystem check.
+Dialogue: 0,0:01:29.28,0:01:31.28,Default,,0,0,0,,This is\Nhighly embarrassing.
+Dialogue: 0,0:01:31.32,0:01:33.04,Default,,0,0,0,,Please, dad unit.
+Dialogue: 0,0:01:33.08,0:01:35.24,Default,,0,0,0,,You will make me\Nlate for school.
+Dialogue: 0,0:01:35.24,0:01:36.68,Default,,0,0,0,,[Doorbell chiming]
+Dialogue: 0,0:01:36.72,0:01:39.12,Default,,0,0,0,,I'll get it.\NI'll get it.\NI'll get it.
+Dialogue: 0,0:01:39.16,0:01:40.68,Default,,0,0,0,,Morning, Mr. Jones.
+Dialogue: 0,0:01:40.72,0:01:42.68,Default,,0,0,0,,State the nature\Nof your business.
+Dialogue: 0,0:01:42.68,0:01:43.92,Default,,0,0,0,,Uh, yeah...
+Dialogue: 0,0:01:43.96,0:01:45.60,Default,,0,0,0,,Uh, it's\Nsomewhere here.
+Dialogue: 0,0:01:45.64,0:01:47.76,Default,,0,0,0,,Inefficient.\NInefficient.\NInefficient.
+Dialogue: 0,0:01:47.80,0:01:49.76,Default,,0,0,0,,Woaah!
+Dialogue: 0,0:01:51.32,0:01:52.32,Default,,0,0,0,,Dad unit,
+Dialogue: 0,0:01:52.36,0:01:54.36,Default,,0,0,0,,please stop being\Nsuch a dork.
+Dialogue: 0,0:01:56.92,0:01:59.00,Default,,0,0,0,,[Honk honk]
+Dialogue: 0,0:02:01.08,0:02:02.72,Default,,0,0,0,,Oh, no. Great.
+Dialogue: 0,0:02:02.76,0:02:04.00,Default,,0,0,0,,Now I missed my bus.
+Dialogue: 0,0:02:04.04,0:02:05.16,Default,,0,0,0,,I will take you.
+Dialogue: 0,0:02:05.20,0:02:08.24,Default,,0,0,0,,No, dad unit.\NWait.
+Dialogue: 0,0:02:08.24,0:02:09.40,Default,,0,0,0,,Stop.
+Dialogue: 0,0:02:09.44,0:02:12.24,Default,,0,0,0,,Almost there.\NAlmost there.\NAlmost there.
+Dialogue: 0,0:02:12.24,0:02:13.64,Default,,0,0,0,,Make way.\NMake way.
+Dialogue: 0,0:02:13.64,0:02:14.80,Default,,0,0,0,,Make way.
+Dialogue: 0,0:02:14.84,0:02:17.12,Default,,0,0,0,,Sassafrassed\Nrobot drivers!
+Dialogue: 0,0:02:17.16,0:02:18.92,Default,,0,0,0,,[Sizzle]\NOh, my sideburns.
+Dialogue: 0,0:02:19.28,0:02:21.12,Default,,0,0,0,,Dad unit, please.
+Dialogue: 0,0:02:21.12,0:02:22.92,Default,,0,0,0,,To avoid further\Nembarrassment,
+Dialogue: 0,0:02:22.92,0:02:24.80,Default,,0,0,0,,please set me down.
+Dialogue: 0,0:02:24.84,0:02:26.72,Default,,0,0,0,,I can walk\Nto school.
+Dialogue: 0,0:02:28.08,0:02:29.36,Default,,0,0,0,,Jenkins?\NHere.
+Dialogue: 0,0:02:29.36,0:02:30.32,Default,,0,0,0,,Jones?
+Dialogue: 0,0:02:33.48,0:02:35.92,Default,,0,0,0,,Have a good day.\NHave a good day.\NHave a good day.
+Dialogue: 0,0:02:37.88,0:02:40.32,Default,,0,0,0,,Good morning,\NMrs. Raincoat.
+Dialogue: 0,0:02:40.36,0:02:41.44,Default,,0,0,0,,[Teeth chattering]
+Dialogue: 0,0:02:41.48,0:02:43.16,Default,,0,0,0,,Good morning,\NMr. Jones.
+Dialogue: 0,0:02:43.20,0:02:45.20,Default,,0,0,0,,Please accept\Nmy apologies.
+Dialogue: 0,0:02:45.24,0:02:48.00,Default,,0,0,0,,My dad unit's programming\Nis slightly outdated.
+Dialogue: 0,0:02:48.04,0:02:50.72,Default,,0,0,0,,Well, it certainly\Nis a lovely day.
+Dialogue: 0,0:02:50.76,0:02:51.68,Default,,0,0,0,,[Tweeting]
+Dialogue: 0,0:02:51.72,0:02:54.00,Default,,0,0,0,,Raincoat: Ha ha!\NAll righty, then.
+Dialogue: 0,0:02:54.04,0:02:55.28,Default,,0,0,0,,Now that\Nthat's over,
+Dialogue: 0,0:02:55.32,0:02:57.20,Default,,0,0,0,,let's open our books\Nto page 12--
+Dialogue: 0,0:02:57.24,0:02:59.84,Default,,0,0,0,,great English poets\Nof the 18th century.
+Dialogue: 0,0:02:59.88,0:03:01.12,Default,,0,0,0,,Ptc?
+Dialogue: 0,0:03:01.16,0:03:03.16,Default,,0,0,0,,This formula is not\Nin my memory banks.
+Dialogue: 0,0:03:03.16,0:03:04.36,Default,,0,0,0,,Total dud, robot.
+Dialogue: 0,0:03:04.36,0:03:07.40,Default,,0,0,0,,Ptc stands for\Nparent-teacher\Nconference night.
+Dialogue: 0,0:03:07.40,0:03:09.92,Default,,0,0,0,,Our moms and dads\Ncome in and talk\Nto the teachers.
+Dialogue: 0,0:03:09.96,0:03:12.04,Default,,0,0,0,,I just hope my folks\Ndon't embarrass me.
+Dialogue: 0,0:03:12.08,0:03:15.92,Default,,0,0,0,,I'm still recovering\Nfrom last year's\Nembarrassment.
+Dialogue: 0,0:03:15.96,0:03:18.72,Default,,0,0,0,,My parents cannot interface\Nwith my teachers.
+Dialogue: 0,0:03:18.76,0:03:21.04,Default,,0,0,0,,My embarrassment levels\Nare already rising.
+Dialogue: 0,0:03:21.08,0:03:22.92,Default,,0,0,0,,This is unacceptable.
+Dialogue: 0,0:03:22.96,0:03:27.12,Default,,0,0,0,,I don't even want to extrapolate\Nthe consequences.
+Dialogue: 0,0:03:27.16,0:03:29.00,Default,,0,0,0,,Conference complete.
+Dialogue: 0,0:03:29.04,0:03:31.36,Default,,0,0,0,,Noooo.
+Dialogue: 0,0:03:31.40,0:03:33.32,Default,,0,0,0,,Raincoat: Well,\Nthis little outburst
+Dialogue: 0,0:03:33.36,0:03:36.32,Default,,0,0,0,,will reflect badly\Non all of you come\NThursday night.
+Dialogue: 0,0:03:36.36,0:03:39.28,Default,,0,0,0,,Aww.\NAww.\NAww.
+Dialogue: 0,0:03:46.08,0:03:48.16,Default,,0,0,0,,Mom unit,\Nwhat are you doing?
+Dialogue: 0,0:03:48.20,0:03:50.16,Default,,0,0,0,,We are running\Nlow on oil.
+Dialogue: 0,0:03:50.20,0:03:52.36,Default,,0,0,0,,I am drilling\Nin an attempt\Nto obtain more.
+Dialogue: 0,0:03:52.40,0:03:54.44,Default,,0,0,0,,You are scaring\Nthe next-door neighbors.
+Dialogue: 0,0:03:54.48,0:03:55.96,Default,,0,0,0,,Man: Never mind\Nthe houseplants.
+Dialogue: 0,0:03:56.00,0:03:58.00,Default,,0,0,0,,Just get in the car!
+Dialogue: 0,0:03:58.04,0:04:00.16,Default,,0,0,0,,Hit it!
+Dialogue: 0,0:04:00.56,0:04:01.88,Default,,0,0,0,,Mom and dad units,
+Dialogue: 0,0:04:01.92,0:04:05.44,Default,,0,0,0,,this Thursday, you will\Nneed to attend conferences\Nwith my teachers
+Dialogue: 0,0:04:05.48,0:04:07.48,Default,,0,0,0,,to discuss my progress\Nat school.
+Dialogue: 0,0:04:07.52,0:04:09.96,Default,,0,0,0,,This is exciting--\Nhuman interface.
+Dialogue: 0,0:04:10.00,0:04:11.76,Default,,0,0,0,,[Siren]
+Dialogue: 0,0:04:11.76,0:04:13.52,Default,,0,0,0,,Woman: Aaah!
+Dialogue: 0,0:04:13.56,0:04:15.00,Default,,0,0,0,,Air raid!
+Dialogue: 0,0:04:15.04,0:04:16.32,Default,,0,0,0,,Run for the hills!
+Dialogue: 0,0:04:16.36,0:04:17.48,Default,,0,0,0,,Sigh.
+Dialogue: 0,0:04:17.52,0:04:19.00,Default,,0,0,0,,[Ahoogah]
+Dialogue: 0,0:04:19.04,0:04:20.16,Default,,0,0,0,,If you wish to attend,
+Dialogue: 0,0:04:20.20,0:04:23.56,Default,,0,0,0,,you must let me upgrade\Nyour human protocol programming.
+Dialogue: 0,0:04:23.60,0:04:25.16,Default,,0,0,0,,Agreed.
+Dialogue: 0,0:04:25.20,0:04:27.12,Default,,0,0,0,,Let's start\Nwith human greetings.
+Dialogue: 0,0:04:27.16,0:04:28.48,Default,,0,0,0,,Nice to meet you.
+Dialogue: 0,0:04:28.48,0:04:30.40,Default,,0,0,0,,[Snap]
+Dialogue: 0,0:04:42.56,0:04:43.96,Default,,0,0,0,,This is hopeless.
+Dialogue: 0,0:04:47.32,0:04:48.56,Default,,0,0,0,,Here.
+Dialogue: 0,0:04:48.60,0:04:51.20,Default,,0,0,0,,This receiving device\Nclashes with my design.
+Dialogue: 0,0:04:51.24,0:04:52.80,Default,,0,0,0,,There is not\Nenough time
+Dialogue: 0,0:04:52.84,0:04:55.12,Default,,0,0,0,,to update\Nyour programming\Nmanually.
+Dialogue: 0,0:04:55.16,0:04:57.80,Default,,0,0,0,,I will have to\Ntransmit instructions\Nwith this.
+Dialogue: 0,0:05:03.28,0:05:06.56,Default,,0,0,0,,Greetings. Welcome.\NHello there, Billy.
+Dialogue: 0,0:05:06.60,0:05:09.92,Default,,0,0,0,,Evening,\NMr. and Mrs. Smith.
+Dialogue: 0,0:05:09.96,0:05:11.92,Default,,0,0,0,,The Jones! Oh, no.
+Dialogue: 0,0:05:11.92,0:05:15.16,Default,,0,0,0,,Not the joneses.
+Dialogue: 0,0:05:15.20,0:05:19.92,Default,,0,0,0,,Uh, uh,\Ng-good evening,\NMr. and Mrs. Jones.
+Dialogue: 0,0:05:20.08,0:05:21.56,Default,,0,0,0,,[Beep]
+Dialogue: 0,0:05:21.60,0:05:25.20,Default,,0,0,0,,Extremely pleasurable\Nto meet you,\NMr. Human principal.
+Dialogue: 0,0:05:25.24,0:05:26.44,Default,,0,0,0,,Likewise, I'm sure.
+Dialogue: 0,0:05:31.16,0:05:32.52,Default,,0,0,0,,Jones, come here.
+Dialogue: 0,0:05:32.56,0:05:33.48,Default,,0,0,0,,Yes, sir?
+Dialogue: 0,0:05:33.52,0:05:35.24,Default,,0,0,0,,Your parents\Nmay be polite,
+Dialogue: 0,0:05:35.28,0:05:37.16,Default,,0,0,0,,but they're\Nstill robots.
+Dialogue: 0,0:05:37.20,0:05:39.08,Default,,0,0,0,,I've got\Nmy eye on you.
+Dialogue: 0,0:05:39.08,0:05:41.00,Default,,0,0,0,,No funny business.
+Dialogue: 0,0:05:41.04,0:05:42.92,Default,,0,0,0,,Yes, sir.
+Dialogue: 0,0:05:42.96,0:05:44.88,Default,,0,0,0,,Mom? Dad?
+Dialogue: 0,0:05:44.92,0:05:46.92,Default,,0,0,0,,[Teeth chattering]
+Dialogue: 0,0:05:46.92,0:05:49.12,Default,,0,0,0,,That's their son.
+Dialogue: 0,0:05:52.56,0:05:54.44,Default,,0,0,0,,Please do not leave\Nmy sight again.
+Dialogue: 0,0:05:54.48,0:05:56.20,Default,,0,0,0,,Socks:\NHey, robot.
+Dialogue: 0,0:05:56.20,0:05:57.40,Default,,0,0,0,,This is\Nmy mom and dad.
+Dialogue: 0,0:05:57.44,0:05:59.52,Default,,0,0,0,,This is my buddy\Nrobot Jones.
+Dialogue: 0,0:05:59.52,0:06:00.52,Default,,0,0,0,,Howdy there.
+Dialogue: 0,0:06:00.56,0:06:04.52,Default,,0,0,0,,And this must be\NMr. and Mrs. Jones?
+Dialogue: 0,0:06:06.08,0:06:06.96,Default,,0,0,0,,[Beep beep]
+Dialogue: 0,0:06:06.96,0:06:09.92,Default,,0,0,0,,May I compliment you\Non your lovely attire?
+Dialogue: 0,0:06:09.96,0:06:11.92,Default,,0,0,0,,Oh, why,\Nthank you,
+Dialogue: 0,0:06:11.96,0:06:14.56,Default,,0,0,0,,and that's a very\Ninteresting brooch\Nyou have on.
+Dialogue: 0,0:06:14.60,0:06:16.48,Default,,0,0,0,,You don't think\Nit clashes\Nwith my design?
+Dialogue: 0,0:06:16.52,0:06:18.64,Default,,0,0,0,,Uh, no. Uh, no,\Nnot at all.
+Dialogue: 0,0:06:18.64,0:06:20.72,Default,,0,0,0,,Principal: May I\Nhave your attention?
+Dialogue: 0,0:06:20.76,0:06:23.56,Default,,0,0,0,,Welcome to parent-teacher\Nconference night,
+Dialogue: 0,0:06:23.60,0:06:27.20,Default,,0,0,0,,a night for parents to find out\Nwhat their kids are up to here
+Dialogue: 0,0:06:27.24,0:06:30.92,Default,,0,0,0,,and for you kids\Nto sweat it out\Nwhile they do.
+Dialogue: 0,0:06:30.96,0:06:35.20,Default,,0,0,0,,It's gonna be\Na long car ride home\Nfor some of you.
+Dialogue: 0,0:06:35.24,0:06:38.80,Default,,0,0,0,,So if we could get started\Nby getting the parents\Nout to the classrooms,
+Dialogue: 0,0:06:38.84,0:06:41.48,Default,,0,0,0,,and you kids stay\Nright where you are.
+Dialogue: 0,0:06:41.52,0:06:43.56,Default,,0,0,0,,Don't get\Nany funny ideas.
+Dialogue: 0,0:06:43.60,0:06:46.60,Default,,0,0,0,,Clancy will be\Nkeeping his good eye on you
+Dialogue: 0,0:06:46.60,0:06:47.56,Default,,0,0,0,,while you wait.
+Dialogue: 0,0:06:47.60,0:06:49.52,Default,,0,0,0,,Oh, this\Nis unacceptable.
+Dialogue: 0,0:06:50.80,0:06:51.72,Default,,0,0,0,,Wait.
+Dialogue: 0,0:06:51.76,0:06:53.12,Default,,0,0,0,,Clancy:\NHey there, fella.
+Dialogue: 0,0:06:53.16,0:06:54.92,Default,,0,0,0,,Where do you think\Nyou're going?
+Dialogue: 0,0:06:54.96,0:06:57.20,Default,,0,0,0,,I must be\Nwithin 30 feet\Nof my parents
+Dialogue: 0,0:06:57.24,0:07:00.72,Default,,0,0,0,,in order for my remote\Nprotocol transmitter\Nto function.
+Dialogue: 0,0:07:00.76,0:07:04.04,Default,,0,0,0,,You'll have to play\Nwith your proto-whatsit\Nfunkifier in here.
+Dialogue: 0,0:07:04.08,0:07:05.80,Default,,0,0,0,,Come on now.
+Dialogue: 0,0:07:05.84,0:07:07.72,Default,,0,0,0,,Oh, this\Nis so bad.
+Dialogue: 0,0:07:07.76,0:07:09.68,Default,,0,0,0,,My parents\Nare out of range.
+Dialogue: 0,0:07:09.72,0:07:11.84,Default,,0,0,0,,I wish my parents\Nwould go\Nout of range.
+Dialogue: 0,0:07:11.88,0:07:13.08,Default,,0,0,0,,Tell me about it.
+Dialogue: 0,0:07:13.12,0:07:15.24,Default,,0,0,0,,You know what\Na total dork my dad is?
+Dialogue: 0,0:07:15.28,0:07:17.12,Default,,0,0,0,,Ok. Let's see.\NWho's next?
+Dialogue: 0,0:07:17.16,0:07:19.88,Default,,0,0,0,,Mr. and Mrs. Jones,\Nyou may come in now.
+Dialogue: 0,0:07:19.92,0:07:21.20,Default,,0,0,0,,Mr. and Mrs. Jones?
+Dialogue: 0,0:07:21.24,0:07:22.88,Default,,0,0,0,,After you, Jones.
+Dialogue: 0,0:07:24.48,0:07:26.24,Default,,0,0,0,,Pleasure to see you\Nagain, Mr. Jones.
+Dialogue: 0,0:07:26.24,0:07:27.88,Default,,0,0,0,,Hello, human.
+Dialogue: 0,0:07:27.92,0:07:30.80,Default,,0,0,0,,Now, your son is doing\Nvery well in English,
+Dialogue: 0,0:07:30.84,0:07:32.72,Default,,0,0,0,,but his poetry\Nis a little dry.
+Dialogue: 0,0:07:32.76,0:07:34.00,Default,,0,0,0,,Raincoat: Here.\NHave a look.
+Dialogue: 0,0:07:34.04,0:07:37.28,Default,,0,0,0,,"If l is greater\Nthan x, go to 2.
+Dialogue: 0,0:07:37.32,0:07:41.12,Default,,0,0,0,,"If = a +1,\Nprint love."
+Dialogue: 0,0:07:41.92,0:07:43.48,Default,,0,0,0,,[Motor whirs]
+Dialogue: 0,0:07:43.52,0:07:44.76,Default,,0,0,0,,There.
+Dialogue: 0,0:07:44.80,0:07:47.16,Default,,0,0,0,,I have destroyed\Nmy son's\Noffensive poetry.
+Dialogue: 0,0:07:47.20,0:07:49.60,Default,,0,0,0,,Uh, ha ha. Thanks.
+Dialogue: 0,0:07:49.64,0:07:51.16,Default,,0,0,0,,English conference\Ncomplete.
+Dialogue: 0,0:07:51.20,0:07:54.76,Default,,0,0,0,,Next conference.\NNext conference.\NNext conference.
+Dialogue: 0,0:07:54.80,0:07:56.52,Default,,0,0,0,,Wait. This time,\Ntry using the...
+Dialogue: 0,0:07:56.56,0:07:57.84,Default,,0,0,0,,[Crash]
+Dialogue: 0,0:07:57.88,0:07:59.84,Default,,0,0,0,,Door.
+Dialogue: 0,0:07:59.88,0:08:01.28,Default,,0,0,0,,Well,\Nas you can see,
+Dialogue: 0,0:08:01.28,0:08:04.48,Default,,0,0,0,,your son\Nis really excelling\Nin my math class.
+Dialogue: 0,0:08:04.52,0:08:05.32,Default,,0,0,0,,In fact,
+Dialogue: 0,0:08:05.36,0:08:07.96,Default,,0,0,0,,he's testing\Nwell above\Ncollege level.
+Dialogue: 0,0:08:08.00,0:08:09.20,Default,,0,0,0,,This does not compute.
+Dialogue: 0,0:08:09.24,0:08:12.08,Default,,0,0,0,,Our son is programmed\Nto operate at genius level.
+Dialogue: 0,0:08:12.12,0:08:14.04,Default,,0,0,0,,Well, I suppose
+Dialogue: 0,0:08:14.08,0:08:16.16,Default,,0,0,0,,there's always room\Nfor improvement,\Nof course,
+Dialogue: 0,0:08:16.20,0:08:20.20,Default,,0,0,0,,but I'm not\Nquite sure what else\Nto assign him.
+Dialogue: 0,0:08:20.24,0:08:21.68,Default,,0,0,0,,He's already solved\Nevery problem
+Dialogue: 0,0:08:21.72,0:08:23.76,Default,,0,0,0,,in every math book\NI own.
+Dialogue: 0,0:08:23.80,0:08:26.00,Default,,0,0,0,,Our son's data input\Nis suffering
+Dialogue: 0,0:08:26.00,0:08:28.04,Default,,0,0,0,,from your inefficient\Nteaching methods.
+Dialogue: 0,0:08:28.04,0:08:29.96,Default,,0,0,0,,Inefficient.\NInefficient.\NInefficient.
+Dialogue: 0,0:08:30.00,0:08:33.20,Default,,0,0,0,,Teacher: Hey, that's\Nschool property.
+Dialogue: 0,0:08:33.64,0:08:34.88,Default,,0,0,0,,Warning.
+Dialogue: 0,0:08:34.92,0:08:37.20,Default,,0,0,0,,Perimeter security\Nthreatened.
+Dialogue: 0,0:08:37.24,0:08:39.04,Default,,0,0,0,,Defense mode\Nactivated.
+Dialogue: 0,0:08:39.60,0:08:41.76,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:41.80,0:08:43.88,Default,,0,0,0,,Oh, my. Oh, dear.\NOh, dear. Oh, dear.\NOh, dear. Oh, dear.
+Dialogue: 0,0:08:43.92,0:08:44.96,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:45.00,0:08:46.32,Default,,0,0,0,,And don't forget--
+Dialogue: 0,0:08:46.36,0:08:50.04,Default,,0,0,0,,I have the combination\Nto all your lockers.
+Dialogue: 0,0:08:50.08,0:08:51.56,Default,,0,0,0,,Principal on P.A.:\NSchool safety patrol,
+Dialogue: 0,0:08:51.56,0:08:53.60,Default,,0,0,0,,please report\Nto room 112.
+Dialogue: 0,0:08:53.64,0:08:55.96,Default,,0,0,0,,Safety patrol?\NThat's me.
+Dialogue: 0,0:08:56.00,0:08:59.68,Default,,0,0,0,,Now, where'd\Nmy safety helmet get to?
+Dialogue: 0,0:08:59.72,0:09:01.04,Default,,0,0,0,,Aha!
+Dialogue: 0,0:09:03.00,0:09:04.60,Default,,0,0,0,,You kids sit tight.
+Dialogue: 0,0:09:04.64,0:09:05.84,Default,,0,0,0,,There might\Nbe trouble.
+Dialogue: 0,0:09:05.84,0:09:06.96,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:09:07.00,0:09:09.28,Default,,0,0,0,,Math teacher:\NHelp! Oh, help!
+Dialogue: 0,0:09:09.28,0:09:10.72,Default,,0,0,0,,What is\Ngoing on in--
+Dialogue: 0,0:09:10.76,0:09:12.12,Default,,0,0,0,,oh, my goodness!
+Dialogue: 0,0:09:14.80,0:09:16.64,Default,,0,0,0,,What?
+Dialogue: 0,0:09:16.68,0:09:18.32,Default,,0,0,0,,What did you do\Nto provoke them?
+Dialogue: 0,0:09:18.32,0:09:19.20,Default,,0,0,0,,All I said was,
+Dialogue: 0,0:09:19.24,0:09:21.56,Default,,0,0,0,,their son could\Nuse a little\Nimprovement.
+Dialogue: 0,0:09:21.60,0:09:23.20,Default,,0,0,0,,Safety patrol\Nreporting, sir.
+Dialogue: 0,0:09:23.24,0:09:26.12,Default,,0,0,0,,They've got\Ntwo of my best\Npinned down in there.
+Dialogue: 0,0:09:26.16,0:09:27.84,Default,,0,0,0,,Those nasty mice\Nout again?
+Dialogue: 0,0:09:27.88,0:09:28.84,Default,,0,0,0,,I'll take care\Nof them.
+Dialogue: 0,0:09:28.88,0:09:29.80,Default,,0,0,0,,No! Wait!
+Dialogue: 0,0:09:29.84,0:09:32.60,Default,,0,0,0,,Don't fret.\NSafety patrol is here.
+Dialogue: 0,0:09:34.44,0:09:36.80,Default,,0,0,0,,Clancy:\NTime for me\Nto get going.
+Dialogue: 0,0:09:36.84,0:09:39.36,Default,,0,0,0,,Why didn't\Nyou tell me\Nit was robots?
+Dialogue: 0,0:09:39.40,0:09:42.24,Default,,0,0,0,,My mom still\Nmakes me wear\Npajamas with feet.
+Dialogue: 0,0:09:43.72,0:09:46.20,Default,,0,0,0,,Oh, ha.\NI was just kidding\Nabout the pajamas.
+Dialogue: 0,0:09:46.24,0:09:48.28,Default,,0,0,0,,Principal on P.A.:\NRobot Jones!
+Dialogue: 0,0:09:48.32,0:09:52.68,Default,,0,0,0,,Report to my office immediately\Nto pick up your parents.
+Dialogue: 0,0:09:52.72,0:09:55.96,Default,,0,0,0,,My embarrassment levels\Nare reaching critical.
+Dialogue: 0,0:09:56.00,0:09:59.76,Default,,0,0,0,,All: ♪ oooh, busted!
+Dialogue: 0,0:10:08.92,0:10:10.20,Default,,0,0,0,,How did\Nthe conference go?
+Dialogue: 0,0:10:10.24,0:10:11.76,Default,,0,0,0,,How did it go.
+Dialogue: 0,0:10:11.80,0:10:13.24,Default,,0,0,0,,How did it go?
+Dialogue: 0,0:10:13.28,0:10:15.28,Default,,0,0,0,,I shudder to think\Nwhat would have\Nhappened
+Dialogue: 0,0:10:15.28,0:10:19.68,Default,,0,0,0,,if Clancy hadn't\Nfound their\Noff switches.
+Dialogue: 0,0:10:19.68,0:10:22.04,Default,,0,0,0,,Principal:\NI hope you're happy,\Nrobot Jones.
+Dialogue: 0,0:10:22.08,0:10:24.64,Default,,0,0,0,,Madman on P.A.: This school\Nwill be closed for months
+Dialogue: 0,0:10:24.68,0:10:28.16,Default,,0,0,0,,thanks to those mechanical\Nmenaces you call parents.
+Dialogue: 0,0:10:28.16,0:10:32.24,Default,,0,0,0,,Hooray!\NHooray!\NHooray!
+Dialogue: 0,0:10:32.28,0:10:35.00,Default,,0,0,0,,Now turn them\Nback on
+Dialogue: 0,0:10:35.04,0:10:37.88,Default,,0,0,0,,and get\Noff my campus!
+Dialogue: 0,0:10:39.88,0:10:41.96,Default,,0,0,0,,Dad: Thank you,\NMr. Human principal,
+Dialogue: 0,0:10:42.00,0:10:44.44,Default,,0,0,0,,for a lovely\Nevening.
+Dialogue: 0,0:10:44.44,0:10:46.20,Default,,0,0,0,,Mind your\Nblood pressure.
+Dialogue: 0,0:10:46.24,0:10:47.76,Default,,0,0,0,,I hope\Nyou're happy.
+Dialogue: 0,0:10:47.80,0:10:50.88,Default,,0,0,0,,Your lack of human protocol\Nhas ruined my social life.
+Dialogue: 0,0:10:50.88,0:10:52.36,Default,,0,0,0,,Boy: There he is!
+Dialogue: 0,0:10:52.40,0:10:54.12,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:10:54.12,0:10:56.08,Default,,0,0,0,,[All cheering]
+Dialogue: 0,0:10:56.12,0:10:57.12,Default,,0,0,0,,Man, robot,
+Dialogue: 0,0:10:57.12,0:11:00.12,Default,,0,0,0,,your parents are, like,\Ntotally the coolest ever.
+Dialogue: 0,0:11:00.16,0:11:01.36,Default,,0,0,0,,Hooray!\NHooray!\NHooray!
+Dialogue: 0,0:11:01.36,0:11:03.64,Default,,0,0,0,,[All cheering]
+Dialogue: 0,0:11:04.88,0:11:06.44,Default,,0,0,0,,Robot, voice-over:\NData log entry--
+Dialogue: 0,0:11:06.48,0:11:08.48,Default,,0,0,0,,tonight I learned that\Nalthough most teenagers
+Dialogue: 0,0:11:08.52,0:11:10.36,Default,,0,0,0,,are embarrassed\Nby their parents,
+Dialogue: 0,0:11:10.40,0:11:13.16,Default,,0,0,0,,each family is unique\Nin its own way.
+Dialogue: 0,0:11:13.20,0:11:16.40,Default,,0,0,0,,What's embarrassing to one\Nmay seem cool to another.
+Dialogue: 0,0:11:16.44,0:11:19.88,Default,,0,0,0,,I am proud to be the son\Nof the coolest parents ever
+Dialogue: 0,0:11:19.92,0:11:21.96,Default,,0,0,0,,and that my pajamas\Ndon't have feet.
+Dialogue: 0,0:11:23.84,0:11:25.44,Default,,0,0,0,,Boy: It was so horrible.\NRight in the middle of class.
+Dialogue: 0,0:11:27.88,0:11:28.88,Default,,0,0,0,,Hey, Shannon.
+Dialogue: 0,0:11:28.92,0:11:31.28,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:11:31.32,0:11:36.12,Default,,0,0,0,,I was just walking by,\Nand you caught my eye.
+Dialogue: 0,0:11:36.16,0:11:38.00,Default,,0,0,0,,It would be\Nto your advantage
+Dialogue: 0,0:11:38.00,0:11:42.12,Default,,0,0,0,,to accompany me\Nto the harvest dance\Nthis Friday.
+Dialogue: 0,0:11:42.16,0:11:45.08,Default,,0,0,0,,I will pick you up\Nat 7:30 in the evening.
+Dialogue: 0,0:11:45.12,0:11:47.60,Default,,0,0,0,,See you around, Shannon.
+Dialogue: 0,0:11:47.64,0:11:51.68,Default,,0,0,0,,Oh, and don't forget to wear\Nthat sweet smile of yours.
+Dialogue: 0,0:11:51.72,0:11:53.88,Default,,0,0,0,,That's right, baby.
+Dialogue: 0,0:11:53.92,0:11:56.32,Default,,0,0,0,,Robot, time for\Nyour morning refueling.
+Dialogue: 0,0:11:56.36,0:11:57.32,Default,,0,0,0,,Mom unit.
+Dialogue: 0,0:11:57.32,0:11:59.84,Default,,0,0,0,,Robot Jones,\Nwhat are you doing?
+Dialogue: 0,0:11:59.88,0:12:01.24,Default,,0,0,0,,Um...um...
+Dialogue: 0,0:12:01.28,0:12:03.16,Default,,0,0,0,,Well...
+Dialogue: 0,0:12:03.20,0:12:04.92,Default,,0,0,0,,Um...
+Dialogue: 0,0:12:11.80,0:12:13.80,Default,,0,0,0,,Uh...
+Dialogue: 0,0:12:13.80,0:12:16.32,Default,,0,0,0,,Sorry, mom unit.\NNo time for\Ncommunication.
+Dialogue: 0,0:12:16.36,0:12:17.84,Default,,0,0,0,,The school bus\Nis waiting.\NGood-bye.
+Dialogue: 0,0:12:57.88,0:13:00.76,Default,,0,0,0,,[Motor revving]
+Dialogue: 0,0:13:04.40,0:13:06.36,Default,,0,0,0,,Um...
+Dialogue: 0,0:13:06.40,0:13:08.12,Default,,0,0,0,,Hello, uh,\NShannon.
+Dialogue: 0,0:13:08.16,0:13:11.20,Default,,0,0,0,,Hey, robot.\NWhat's up?
+Dialogue: 0,0:13:12.04,0:13:14.20,Default,,0,0,0,,Um...
+Dialogue: 0,0:13:14.24,0:13:16.00,Default,,0,0,0,,Shannon?\NYes, robot?
+Dialogue: 0,0:13:17.20,0:13:19.40,Default,,0,0,0,,Um...
+Dialogue: 0,0:13:20.16,0:13:21.20,Default,,0,0,0,,Uhh...
+Dialogue: 0,0:13:21.24,0:13:23.24,Default,,0,0,0,,Yes, robot?
+Dialogue: 0,0:13:23.24,0:13:27.24,Default,,0,0,0,,Uh...\NHee hee hee.
+Dialogue: 0,0:13:31.96,0:13:32.88,Default,,0,0,0,,Ho ho ho ho.
+Dialogue: 0,0:13:32.92,0:13:35.12,Default,,0,0,0,,Ho ho\Nho ho ho ho.
+Dialogue: 0,0:13:35.12,0:13:36.68,Default,,0,0,0,,Uh, yes, robot?
+Dialogue: 0,0:13:36.72,0:13:39.08,Default,,0,0,0,,Would...would...\NW-Would you--
+Dialogue: 0,0:13:39.12,0:13:40.04,Default,,0,0,0,,socks:\NHey, robot.
+Dialogue: 0,0:13:40.08,0:13:41.28,Default,,0,0,0,,Want to get\Nsome lunch?
+Dialogue: 0,0:13:41.32,0:13:43.24,Default,,0,0,0,,Oh, what? Who?
+Dialogue: 0,0:13:43.28,0:13:44.96,Default,,0,0,0,,Hello,\Nhuman unit socks.
+Dialogue: 0,0:13:45.00,0:13:46.72,Default,,0,0,0,,How are you\Nthis fine morning?
+Dialogue: 0,0:13:46.76,0:13:48.96,Default,,0,0,0,,Shine your shoes?\NZip your jacket?
+Dialogue: 0,0:13:49.00,0:13:51.40,Default,,0,0,0,,Excavate solidified\Nmucus granules\Nfrom your nasal cavity?
+Dialogue: 0,0:13:51.40,0:13:53.40,Default,,0,0,0,,Hey! No personal\Ntouching.
+Dialogue: 0,0:13:53.40,0:13:54.72,Default,,0,0,0,,I just wanted\Nto borrow your\Nmath homework.
+Dialogue: 0,0:13:54.76,0:13:56.24,Default,,0,0,0,,Sheesh.
+Dialogue: 0,0:13:56.24,0:13:57.68,Default,,0,0,0,,So, sha--
+Dialogue: 0,0:13:57.72,0:13:58.92,Default,,0,0,0,,huh?
+Dialogue: 0,0:14:02.72,0:14:04.28,Default,,0,0,0,,Lunch.
+Dialogue: 0,0:14:05.08,0:14:07.88,Default,,0,0,0,,Dudes, he tried\Nto pick my nose.
+Dialogue: 0,0:14:07.92,0:14:09.92,Default,,0,0,0,,Oh, I'm eating.
+Dialogue: 0,0:14:09.92,0:14:11.88,Default,,0,0,0,,Robot: Greetings,\Nhuman lunch eaters.
+Dialogue: 0,0:14:11.92,0:14:15.04,Default,,0,0,0,,May I sit adjacent\Nto you, socks?\NWhatever.
+Dialogue: 0,0:14:15.08,0:14:18.28,Default,,0,0,0,,I am sorry I am responding\Nin such a strange manner,
+Dialogue: 0,0:14:18.32,0:14:19.96,Default,,0,0,0,,but my circuitry\Nis overloading
+Dialogue: 0,0:14:19.96,0:14:22.76,Default,,0,0,0,,from the pressures\Nof the harvest dance\Nthis Friday.
+Dialogue: 0,0:14:22.80,0:14:23.84,Default,,0,0,0,,What for, robot?
+Dialogue: 0,0:14:23.88,0:14:25.32,Default,,0,0,0,,It's just\Na stupid dance.
+Dialogue: 0,0:14:25.36,0:14:26.72,Default,,0,0,0,,I have observed\Na ritual
+Dialogue: 0,0:14:26.76,0:14:29.24,Default,,0,0,0,,where the male species\Nasks the female species
+Dialogue: 0,0:14:29.24,0:14:30.84,Default,,0,0,0,,to accompany them\Nto the dance.
+Dialogue: 0,0:14:30.88,0:14:31.96,Default,,0,0,0,,So?
+Dialogue: 0,0:14:32.00,0:14:34.12,Default,,0,0,0,,But when I try\Nto ask Shannon,
+Dialogue: 0,0:14:34.16,0:14:37.72,Default,,0,0,0,,my vocal\Ninformation relay unit\Nbegins to stutter,
+Dialogue: 0,0:14:37.76,0:14:40.48,Default,,0,0,0,,and my temperature Gauge\Nbegins to overheat,
+Dialogue: 0,0:14:40.48,0:14:42.48,Default,,0,0,0,,causing me to perform\Ninefficiently.
+Dialogue: 0,0:14:42.52,0:14:44.84,Default,,0,0,0,,[All giggling]
+Dialogue: 0,0:14:44.88,0:14:47.36,Default,,0,0,0,,[All laughing]
+Dialogue: 0,0:14:50.28,0:14:51.24,Default,,0,0,0,,Ooh.
+Dialogue: 0,0:14:51.28,0:14:52.44,Default,,0,0,0,,♪ Robot\Nlikes Shannon ♪
+Dialogue: 0,0:14:52.48,0:14:54.40,Default,,0,0,0,,♪ robot\Nlikes Shannon ♪
+Dialogue: 0,0:14:54.44,0:14:56.84,Default,,0,0,0,,[Imitating robot]\NOh, Shannon,\NI love you.
+Dialogue: 0,0:14:56.88,0:14:59.52,Default,,0,0,0,,Please kiss me\Non my vocal slot.
+Dialogue: 0,0:14:59.56,0:15:01.04,Default,,0,0,0,,[Imitating Shannon]\NNow, robot,
+Dialogue: 0,0:15:01.04,0:15:03.28,Default,,0,0,0,,I'm not\Nthat kind of girl.
+Dialogue: 0,0:15:03.32,0:15:05.44,Default,,0,0,0,,[Laughing]
+Dialogue: 0,0:15:07.32,0:15:09.44,Default,,0,0,0,,All: ♪ robot\Nlikes Shannon ♪
+Dialogue: 0,0:15:09.48,0:15:11.36,Default,,0,0,0,,♪ robot likes Shannon
+Dialogue: 0,0:15:11.40,0:15:13.56,Default,,0,0,0,,♪ robot\Nlikes Shannon ♪
+Dialogue: 0,0:15:13.60,0:15:15.16,Default,,0,0,0,,♪ robot and Shannon
+Dialogue: 0,0:15:15.20,0:15:16.40,Default,,0,0,0,,♪ sitting in a tree
+Dialogue: 0,0:15:16.44,0:15:19.36,Default,,0,0,0,,♪ k-i-s-s-i-n-g
+Dialogue: 0,0:15:19.40,0:15:21.12,Default,,0,0,0,,♪ first comes love
+Dialogue: 0,0:15:21.16,0:15:22.88,Default,,0,0,0,,♪ then comes marriage
+Dialogue: 0,0:15:22.92,0:15:25.44,Default,,0,0,0,,♪ then comes a baby\Nin a baby carriage ♪
+Dialogue: 0,0:15:27.60,0:15:29.20,Default,,0,0,0,,[Giggles]
+Dialogue: 0,0:15:29.24,0:15:30.52,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:15:30.56,0:15:31.80,Default,,0,0,0,,I do not want\Nto ask Shannon
+Dialogue: 0,0:15:31.80,0:15:33.44,Default,,0,0,0,,to the dance\Nanymore.
+Dialogue: 0,0:15:33.48,0:15:36.28,Default,,0,0,0,,Hey, we're sorry\Nfor making fun\Nof you, robot.
+Dialogue: 0,0:15:36.32,0:15:38.04,Default,,0,0,0,,You should\Nstill ask Shannon.
+Dialogue: 0,0:15:38.04,0:15:39.84,Default,,0,0,0,,It's cool to go\Nwith someone\Nto the dance.
+Dialogue: 0,0:15:39.88,0:15:41.92,Default,,0,0,0,,But I don't want\Na cyborg baby.
+Dialogue: 0,0:15:41.96,0:15:43.96,Default,,0,0,0,,I don't know\Nwhat you're talking\Nabout, robot,
+Dialogue: 0,0:15:44.00,0:15:45.28,Default,,0,0,0,,but Shannon's\Nright over there,
+Dialogue: 0,0:15:45.32,0:15:47.60,Default,,0,0,0,,and she's\Nlooking good.
+Dialogue: 0,0:15:47.64,0:15:50.40,Default,,0,0,0,,[Slurping]
+Dialogue: 0,0:15:54.52,0:15:57.12,Default,,0,0,0,,[Coughs]
+Dialogue: 0,0:15:57.16,0:15:58.84,Default,,0,0,0,,Now's your chance,\Nrobot.
+Dialogue: 0,0:15:58.88,0:16:01.04,Default,,0,0,0,,But I don't want\Nto be a father unit.
+Dialogue: 0,0:16:01.08,0:16:03.00,Default,,0,0,0,,Hurry up, robot.\NShe's leaving.
+Dialogue: 0,0:16:03.00,0:16:05.44,Default,,0,0,0,,Now go get her.
+Dialogue: 0,0:16:05.48,0:16:08.44,Default,,0,0,0,,Oh, hi, robot Jones.
+Dialogue: 0,0:16:08.48,0:16:10.44,Default,,0,0,0,,H-H-Hi, sh-Shannon.
+Dialogue: 0,0:16:12.48,0:16:15.16,Default,,0,0,0,,You know, robot,\Nclass starts\Nin 4 minutes.
+Dialogue: 0,0:16:15.20,0:16:16.52,Default,,0,0,0,,So what's\Non your mind?
+Dialogue: 0,0:16:21.92,0:16:23.16,Default,,0,0,0,,All right, then.
+Dialogue: 0,0:16:23.20,0:16:24.84,Default,,0,0,0,,See you later,\Nrobot.
+Dialogue: 0,0:16:27.84,0:16:28.96,Default,,0,0,0,,[Boom]
+Dialogue: 0,0:16:28.96,0:16:31.40,Default,,0,0,0,,[Whirring]
+Dialogue: 0,0:16:31.72,0:16:34.40,Default,,0,0,0,,[All laughing]
+Dialogue: 0,0:16:36.80,0:16:38.96,Default,,0,0,0,,I am embarrassed.
+Dialogue: 0,0:16:39.00,0:16:39.92,Default,,0,0,0,,Hey!
+Dialogue: 0,0:16:39.96,0:16:41.24,Default,,0,0,0,,There's 3 days left
+Dialogue: 0,0:16:41.28,0:16:42.84,Default,,0,0,0,,before the big dance.
+Dialogue: 0,0:17:03.28,0:17:05.48,Default,,0,0,0,,Hi, robot.
+Dialogue: 0,0:17:08.00,0:17:09.96,Default,,0,0,0,,Oh...oh...
+Dialogue: 0,0:17:10.00,0:17:12.64,Default,,0,0,0,,Danger.
+Dialogue: 0,0:17:12.84,0:17:14.00,Default,,0,0,0,,[Boom]
+Dialogue: 0,0:17:14.04,0:17:16.64,Default,,0,0,0,,[Screaming]
+Dialogue: 0,0:17:33.84,0:17:34.92,Default,,0,0,0,,[Knocks]
+Dialogue: 0,0:17:34.96,0:17:36.96,Default,,0,0,0,,Special delivery.
+Dialogue: 0,0:17:42.08,0:17:43.24,Default,,0,0,0,,[Boom]
+Dialogue: 0,0:17:43.28,0:17:45.76,Default,,0,0,0,,[Screaming]
+Dialogue: 0,0:17:58.44,0:17:59.40,Default,,0,0,0,,[Whirring]
+Dialogue: 0,0:17:59.40,0:18:00.64,Default,,0,0,0,,Hoo-whee!
+Dialogue: 0,0:18:00.68,0:18:05.72,Default,,0,0,0,,That robot boy\Nsure can stink up\Nsomething ugly.
+Dialogue: 0,0:18:06.28,0:18:08.48,Default,,0,0,0,,Ooh, woe is me.
+Dialogue: 0,0:18:08.52,0:18:11.56,Default,,0,0,0,,I will never have\Nthe courage to ask\NShannon to the dance.
+Dialogue: 0,0:18:11.60,0:18:12.96,Default,,0,0,0,,Shannon:\NHi, robot Jones.
+Dialogue: 0,0:18:13.00,0:18:13.92,Default,,0,0,0,,Shannon?
+Dialogue: 0,0:18:13.92,0:18:14.96,Default,,0,0,0,,Hi, robot Jones.
+Dialogue: 0,0:18:15.00,0:18:17.64,Default,,0,0,0,,Are you going\Nto the dance tonight?\NBecause I am,
+Dialogue: 0,0:18:17.68,0:18:19.52,Default,,0,0,0,,even though no one\Nasked me to the dance.
+Dialogue: 0,0:18:19.52,0:18:21.60,Default,,0,0,0,,I'm going to dance\Nall night long with\Nanybody who asks me
+Dialogue: 0,0:18:21.64,0:18:23.48,Default,,0,0,0,,because\NI love to dance.
+Dialogue: 0,0:18:23.52,0:18:25.68,Default,,0,0,0,,I just wish someone\Nhad asked me to the dance.
+Dialogue: 0,0:18:25.72,0:18:29.40,Default,,0,0,0,,It could be\Nabsolutely anybody,\Nand I would say yes.
+Dialogue: 0,0:18:29.40,0:18:32.44,Default,,0,0,0,,Well, hope I get\Nto dance with somebody.
+Dialogue: 0,0:18:33.04,0:18:34.56,Default,,0,0,0,,[Boom]
+Dialogue: 0,0:18:34.60,0:18:37.36,Default,,0,0,0,,[Whirring]
+Dialogue: 0,0:18:37.40,0:18:41.08,Default,,0,0,0,,But that somebody\Nisn't going to be you,\Nrobot Jones.
+Dialogue: 0,0:18:41.12,0:18:45.60,Default,,0,0,0,,Yecch!\NTotally gross.
+Dialogue: 0,0:18:45.64,0:18:47.00,Default,,0,0,0,,The harvest dance.
+Dialogue: 0,0:18:51.12,0:18:52.52,Default,,0,0,0,,Don't let it\Nget you down,\Nrobot.
+Dialogue: 0,0:18:52.52,0:18:55.48,Default,,0,0,0,,None of us\Nhave dates.
+Dialogue: 0,0:18:55.56,0:18:57.40,Default,,0,0,0,,[Music playing]
+Dialogue: 0,0:18:57.44,0:18:58.92,Default,,0,0,0,,Yo, yo, yo, y'all.
+Dialogue: 0,0:18:58.96,0:19:01.40,Default,,0,0,0,,Happy hip-hop holiday\Nharvest dance. Ow!
+Dialogue: 0,0:19:01.44,0:19:04.96,Default,,0,0,0,,Now, y'all shake\Nyour little booties, you hear?
+Dialogue: 0,0:19:23.92,0:19:26.12,Default,,0,0,0,,No, no, no.\NThis ain't right.
+Dialogue: 0,0:19:26.16,0:19:30.56,Default,,0,0,0,,Those little guys should\Nbe dancing and dancing\Nwith one another.
+Dialogue: 0,0:19:30.56,0:19:32.00,Default,,0,0,0,,No, no, no.\NThis ain't right.
+Dialogue: 0,0:19:32.96,0:19:34.68,Default,,0,0,0,,Clancy: Gotcha!
+Dialogue: 0,0:19:34.72,0:19:36.60,Default,,0,0,0,,Clancy:\NYou, too, sister.
+Dialogue: 0,0:19:36.60,0:19:38.52,Default,,0,0,0,,Now you two are gonna\Ndo what comes natural
+Dialogue: 0,0:19:38.56,0:19:40.36,Default,,0,0,0,,between a boy\Nand a girl.
+Dialogue: 0,0:19:40.40,0:19:42.32,Default,,0,0,0,,You're gonna dance.
+Dialogue: 0,0:19:46.44,0:19:48.60,Default,,0,0,0,,What the--
+Dialogue: 0,0:19:49.56,0:19:52.44,Default,,0,0,0,,oh, man.\NRobot's\Ngonna blow.
+Dialogue: 0,0:19:53.96,0:19:55.16,Default,,0,0,0,,If I was Shannon\Nright now,
+Dialogue: 0,0:19:55.20,0:19:56.80,Default,,0,0,0,,I would totally die.
+Dialogue: 0,0:19:58.72,0:20:00.60,Default,,0,0,0,,Now, that's\Nembarrassing.
+Dialogue: 0,0:20:02.68,0:20:03.72,Default,,0,0,0,,Must...
+Dialogue: 0,0:20:03.76,0:20:04.92,Default,,0,0,0,,Hold...
+Dialogue: 0,0:20:04.96,0:20:06.12,Default,,0,0,0,,It...
+Dialogue: 0,0:20:06.16,0:20:07.08,Default,,0,0,0,,In.
+Dialogue: 0,0:20:07.12,0:20:08.04,Default,,0,0,0,,Must...
+Dialogue: 0,0:20:08.08,0:20:09.04,Default,,0,0,0,,Hold...
+Dialogue: 0,0:20:09.08,0:20:10.04,Default,,0,0,0,,It...
+Dialogue: 0,0:20:10.08,0:20:11.04,Default,,0,0,0,,In.
+Dialogue: 0,0:20:11.08,0:20:12.40,Default,,0,0,0,,[Whirring]
+Dialogue: 0,0:20:12.40,0:20:13.84,Default,,0,0,0,,[Record scratches]
+Dialogue: 0,0:20:13.84,0:20:14.92,Default,,0,0,0,,[All gasp]
+Dialogue: 0,0:20:14.96,0:20:15.88,Default,,0,0,0,,[Whirring\Nrhythmically]
+Dialogue: 0,0:20:15.92,0:20:17.00,Default,,0,0,0,,Woo!
+Dialogue: 0,0:20:17.04,0:20:20.04,Default,,0,0,0,,Now, that is one phat\Npilgrim beat.
+Dialogue: 0,0:20:20.08,0:20:21.92,Default,,0,0,0,,[Scratching]
+Dialogue: 0,0:20:21.96,0:20:25.44,Default,,0,0,0,,[Drum machine\Nplaying along]
+Dialogue: 0,0:20:25.48,0:20:26.88,Default,,0,0,0,,He's right.
+Dialogue: 0,0:20:26.88,0:20:29.08,Default,,0,0,0,,That is one funky beat.
+Dialogue: 0,0:20:29.12,0:20:31.64,Default,,0,0,0,,[Synthesizer playing]
+Dialogue: 0,0:20:32.24,0:20:34.20,Default,,0,0,0,,Man, look\Nat robot go.
+Dialogue: 0,0:20:34.24,0:20:36.16,Default,,0,0,0,,Gee.\NWow.\NYeah!
+Dialogue: 0,0:20:36.20,0:20:37.44,Default,,0,0,0,,Cool.\NYeah.
+Dialogue: 0,0:20:37.48,0:20:40.04,Default,,0,0,0,,Oh, my gosh,\Nthat robot's hot.
+Dialogue: 0,0:20:40.08,0:20:42.68,Default,,0,0,0,,Girl: Oh, yeah.\NLet's go, robot.
+Dialogue: 0,0:20:42.72,0:20:44.52,Default,,0,0,0,,Go, robot.
+Dialogue: 0,0:20:49.24,0:20:50.36,Default,,0,0,0,,Robot, voice-over:\NData log entry--
+Dialogue: 0,0:20:50.36,0:20:53.96,Default,,0,0,0,,becoming nervous can lead\Nto awkwardness and clumsiness,
+Dialogue: 0,0:20:54.00,0:20:55.92,Default,,0,0,0,,which in a junior high school\Nenvironment,
+Dialogue: 0,0:20:55.96,0:20:58.20,Default,,0,0,0,,can be quite\Nembarrassing.
+Dialogue: 0,0:20:58.20,0:21:01.84,Default,,0,0,0,,However, being awkward\Ncan sometimes\Nmake you successful
+Dialogue: 0,0:21:01.88,0:21:04.68,Default,,0,0,0,,like a modern\Nobservational comedian.
+Dialogue: 0,0:21:04.72,0:21:08.40,Default,,0,0,0,,But I am glad that I don't\Nhave to be a dorky comedian
+Dialogue: 0,0:21:08.44,0:21:10.44,Default,,0,0,0,,to be popular\Nwith the ladies.
